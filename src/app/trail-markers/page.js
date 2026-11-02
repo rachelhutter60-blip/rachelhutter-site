@@ -160,7 +160,6 @@ export default function TrailMarkers() {
     if (!email) { setError('Please enter your email address.'); return; }
     setSubmitting(true);
     setError('');
-    const chapterList = chosen.map((p) => p.chapter).join(', ');
     try {
       const res = await fetch('/api/subscribe', {
         method: 'POST',
@@ -168,7 +167,10 @@ export default function TrailMarkers() {
         body: JSON.stringify({
           email,
           name,
-          trailMarkers: chapterList,
+          source: 'trail_markers',
+          details: {
+            chapters: chosen.map((p) => p.chapter),
+          },
         }),
       });
       const data = await res.json();

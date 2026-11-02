@@ -114,7 +114,6 @@ export default function Survey() {
     if (!email) { setError('Please enter your email address.'); return; }
     setSubmitting(true);
     setError('');
-    const summary = QUESTIONS.map(q => `Q${q.id}: ${answers[q.id] || 'unanswered'}`).join(', ');
     try {
       const res = await fetch('/api/subscribe', {
         method: 'POST',
@@ -122,11 +121,20 @@ export default function Survey() {
         body: JSON.stringify({
           email,
           name,
-          trailMarkers: `Survey results — ${summary} | Similarity: ${similarity} | Experience: ${experience} | Level: ${leadershipLevel}`,
+          source: 'survey',
+          details: {
+            answers,
+            similarity,
+            experience,
+            leadership_level: leadershipLevel,
+          },
         }),
       });
       if (res.ok) { setSubmitted(true); }
-      else { setError('Something went wrong. Please try again.'); }
+      else {
+        const data = await res.json().catch(() => null);
+        setError(data?.error || 'Something went wrong. Please try again.');
+      }
     } catch (err) { setError('Something went wrong. Please try again.'); }
     setSubmitting(false);
   };
