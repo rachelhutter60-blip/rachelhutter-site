@@ -52,6 +52,26 @@ export default function Home() {
         </div>
       </nav>
 
+      {/* ── BOOK COMING SOON ────────────────────────────────── */}
+      <section style={{ background: '#f8faf9', padding: '2rem 2rem 0', borderBottom: '1px solid #e5e7eb' }}>
+        <div style={{ maxWidth: 900, margin: '0 auto', textAlign: 'center' }}>
+          <Image
+            src="/RachelHutter_FBLI_Post_ComingSoon.png"
+            alt="Coming soon: Running Your Career — Trail Markers to Your Dream by Rachel Hutter"
+            width={1024}
+            height={834}
+            priority
+            style={{
+              width: '100%',
+              height: 'auto',
+              borderRadius: 12,
+              boxShadow: '0 12px 40px rgba(0,0,0,0.12)',
+              marginBottom: 24,
+            }}
+          />
+        </div>
+      </section>
+
       {/* ── HERO ────────────────────────────────────────────── */}
       <section style={{ background: '#1a7268', color: 'white', padding: '5rem 2rem' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3rem', alignItems: 'center' }}>
