@@ -248,23 +248,13 @@ export default function Home() {
 
       {/* ── PHOTOS ──────────────────────────────────────────── */}
       <section>
-        <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', height: 360 }}>
-          <div style={{ overflow: 'hidden', position: 'relative' }}>
-            <Image
-              src="/Hutter SWE Keynote Pano.jpg"
-              alt="Rachel Hutter keynote audience"
-              fill
-              style={{ objectFit: 'cover', objectPosition: 'center 60%' }}
-            />
-          </div>
-          <div style={{ overflow: 'hidden', position: 'relative' }}>
-            <Image
-              src="/Hutter SWE Keynote crowd.jpg"
-              alt="Rachel Hutter speaking"
-              fill
-              style={{ objectFit: 'cover' }}
-            />
-          </div>
+        <div style={{ position: 'relative', height: 360, overflow: 'hidden' }}>
+          <Image
+            src="/Hutter SWE Keynote crowd.jpg"
+            alt="Rachel Hutter speaking"
+            fill
+            style={{ objectFit: 'cover', objectPosition: 'center' }}
+          />
         </div>
       </section>
 

@@ -51,6 +51,22 @@ export default function Speaking() {
         <div style={{ width: 100 }} />
       </div>
 
+      {/* Keynote banner */}
+      <div style={{ width: '100%', overflow: 'hidden', lineHeight: 0, background: TEAL_DARK }}>
+        <img
+          src="/Hutter_SWE_Keynote_Pano.png"
+          alt="Rachel Hutter delivering a keynote to a large audience"
+          style={{
+            width: '100%',
+            height: 'auto',
+            display: 'block',
+            objectFit: 'cover',
+            objectPosition: 'center right',
+            maxHeight: 280,
+          }}
+        />
+      </div>
+
       {/* Tab navigation */}
       <div style={{ background: TEAL_DARK, display: 'flex', justifyContent: 'center', gap: 0 }}>
         {panels.map((p, i) => (
@@ -87,50 +103,45 @@ export default function Speaking() {
 
           {/* ── PANEL 1: COVER / BIO ─────────────────────────── */}
           {active === 0 && (
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24, alignItems: 'start' }}>
-
-              {/* Left: Photo + Bio */}
-              <div style={{ background: TEAL, borderRadius: 16, padding: '2rem', color: WHITE }}>
-                <div style={{
-                  width: 180, height: 180, borderRadius: '50%', overflow: 'hidden',
-                  margin: '0 auto 1.5rem', border: '4px solid rgba(255,255,255,0.3)'
-                }}>
+            <div>
+              {/* Photo + Bio side by side */}
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24, alignItems: 'stretch', marginBottom: 24 }}>
+                <div style={{ borderRadius: 16, overflow: 'hidden', background: TEAL_DARK, minHeight: 320 }}>
                   <img
-                    src="/Rachel Hutter Headshot-2.jpeg"
-                    alt="Rachel Hutter keynote speaker"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
-                    onError={(e) => {
-                      (e.target as HTMLImageElement).style.display = 'none';
-                    }}
+                    src="/Rachel_Hutter_Radiate_Change.jpg"
+                    alt="Rachel Hutter speaking at a podium"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center', display: 'block' }}
                   />
                 </div>
 
-                <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
-                  <div style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 6 }}>BIO</div>
-                  <div style={{ width: 40, height: 2, background: 'rgba(255,255,255,0.5)', margin: '0 auto 16px' }} />
-                </div>
+                <div style={{ background: TEAL, borderRadius: 16, padding: '2rem', color: WHITE, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+                  <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
+                    <div style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 6 }}>BIO</div>
+                    <div style={{ width: 40, height: 2, background: 'rgba(255,255,255,0.5)', margin: '0 auto 16px' }} />
+                  </div>
 
-                <p style={{ fontSize: 14, lineHeight: 1.7, opacity: 0.95, marginBottom: 16 }}>
-                  Rachel Hutter is a former Executive Vice President of Studio Operations for Walt Disney Studios and a respected leader known for transforming complex organizations through strategic change, operational excellence, and people-first leadership.
-                </p>
-                <p style={{ fontSize: 14, lineHeight: 1.7, opacity: 0.95 }}>
-                  Over nearly three decades with The Walt Disney Company, Rachel led large-scale operational initiatives across Disney Parks, Disney Experiences, and Walt Disney Studios. Her career spans engineering, technology implementation, safety innovation, executive leadership, and organizational transformation.
-                </p>
+                  <p style={{ fontSize: 14, lineHeight: 1.7, opacity: 0.95, marginBottom: 16 }}>
+                    Rachel Hutter is a former Executive Vice President of Studio Operations for Walt Disney Studios and a respected leader known for transforming complex organizations through strategic change, operational excellence, and people-first leadership.
+                  </p>
+                  <p style={{ fontSize: 14, lineHeight: 1.7, opacity: 0.95 }}>
+                    Over nearly three decades with The Walt Disney Company, Rachel led large-scale operational initiatives across Disney Parks, Disney Experiences, and Walt Disney Studios. Her career spans engineering, technology implementation, safety innovation, executive leadership, and organizational transformation.
+                  </p>
+                </div>
               </div>
 
-              {/* Right: Tagline + Contact */}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+              {/* Tagline + Name + Contact */}
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 20, alignItems: 'stretch' }}>
 
                 {/* Tagline card */}
-                <div style={{ background: WHITE, borderRadius: 16, padding: '2rem', textAlign: 'center', border: `1px solid ${TEAL}20` }}>
-                  <p style={{ fontSize: 20, lineHeight: 1.5, color: TEAL, fontStyle: 'italic', fontWeight: 600 }}>
+                <div style={{ background: WHITE, borderRadius: 16, padding: '2rem', textAlign: 'center', border: `1px solid ${TEAL}20`, display: 'flex', alignItems: 'center' }}>
+                  <p style={{ fontSize: 16, lineHeight: 1.5, color: TEAL, fontStyle: 'italic', fontWeight: 600 }}>
                     &ldquo;The Disney executive who teaches leaders how to navigate change without sacrificing trust, culture, or performance.&rdquo;
                   </p>
                 </div>
 
                 {/* Name plate */}
-                <div style={{ background: WHITE, borderRadius: 16, padding: '2rem', textAlign: 'center', border: `1px solid ${TEAL}20` }}>
-                  <h1 style={{ fontSize: 36, fontWeight: 700, color: TEAL, letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: 8, lineHeight: 1.1 }}>
+                <div style={{ background: WHITE, borderRadius: 16, padding: '2rem', textAlign: 'center', border: `1px solid ${TEAL}20`, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+                  <h1 style={{ fontSize: 28, fontWeight: 700, color: TEAL, letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: 8, lineHeight: 1.1 }}>
                     RACHEL<br />HUTTER
                   </h1>
                   <div style={{ width: 40, height: 2, background: TEAL, margin: '12px auto' }} />
@@ -140,33 +151,30 @@ export default function Speaking() {
                 </div>
 
                 {/* Contact card */}
-                <div style={{ background: TEAL, borderRadius: 16, padding: '1.75rem', color: WHITE, textAlign: 'center' }}>
+                <div style={{ background: TEAL, borderRadius: 16, padding: '1.5rem', color: WHITE, textAlign: 'center' }}>
                   <div style={{ fontSize: 11, letterSpacing: '0.15em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 6 }}>CONTACT</div>
-                  <div style={{ width: 40, height: 2, background: 'rgba(255,255,255,0.4)', margin: '0 auto 20px' }} />
+                  <div style={{ width: 40, height: 2, background: 'rgba(255,255,255,0.4)', margin: '0 auto 16px' }} />
 
-                  <p style={{ fontSize: 13, opacity: 0.85, marginBottom: 20 }}>
+                  <p style={{ fontSize: 12, opacity: 0.85, marginBottom: 16 }}>
                     For booking inquiries, please contact Rachel directly.
                   </p>
 
-                  <a href="tel:3213545866" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, color: WHITE, textDecoration: 'none', marginBottom: 14 }}>
-                    <div style={{ width: 36, height: 36, borderRadius: '50%', background: TEAL_DARK, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 16 }}>📞</div>
-                    <span style={{ fontSize: 15, fontWeight: 600 }}>321-354-5866</span>
+                  <a href="tel:3213545866" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, color: WHITE, textDecoration: 'none', marginBottom: 12 }}>
+                    <span style={{ fontSize: 14, fontWeight: 600 }}>321-354-5866</span>
                   </a>
 
-                  <a href="mailto:rachelhutter60@gmail.com" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, color: WHITE, textDecoration: 'none', marginBottom: 20 }}>
-                    <div style={{ width: 36, height: 36, borderRadius: '50%', background: TEAL_DARK, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 16 }}>✉️</div>
-                    <span style={{ fontSize: 14 }}>rachelhutter60@gmail.com</span>
+                  <a href="mailto:rachelhutter60@gmail.com" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, color: WHITE, textDecoration: 'none', marginBottom: 16 }}>
+                    <span style={{ fontSize: 13 }}>rachelhutter60@gmail.com</span>
                   </a>
 
-                  <div style={{ borderTop: '1px solid rgba(255,255,255,0.2)', paddingTop: 16 }}>
-                    <div style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 8 }}>🎤 SEE RACHEL SPEAK</div>
+                  <div style={{ borderTop: '1px solid rgba(255,255,255,0.2)', paddingTop: 12 }}>
                     <a
                       href="https://www.youtube.com/watch?v=cQCd8eaeSeo&t=3420s"
                       target="_blank"
                       rel="noopener noreferrer"
-                      style={{ color: WHITE, fontSize: 13, opacity: 0.9 }}
+                      style={{ color: WHITE, fontSize: 12, opacity: 0.9 }}
                     >
-                      View SWE National Conference Keynote →
+                      View SWE Keynote →
                     </a>
                   </div>
                 </div>
@@ -236,17 +244,21 @@ export default function Speaking() {
 
               {/* Right: Photos + storytelling text */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-                <div style={{ borderRadius: 16, overflow: 'hidden', height: 280 }}>
-                  <img
-                    src="/Hutter SWE Keynote Landscape.jpg"
-                    alt="Rachel Hutter speaking"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-                    onError={(e) => {
-                      const target = e.target as HTMLImageElement;
-                      target.parentElement!.style.background = TEAL;
-                      target.style.display = 'none';
-                    }}
-                  />
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+                  <div style={{ borderRadius: 16, overflow: 'hidden', height: 380, background: TEAL_DARK }}>
+                    <img
+                      src="/Rachel_Hutter_Widener_Keynote.jpg"
+                      alt="Rachel Hutter speaking at Widener University"
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center center' }}
+                    />
+                  </div>
+                  <div style={{ borderRadius: 16, overflow: 'hidden', height: 380, background: TEAL_DARK }}>
+                    <img
+                      src="/Rachel_Hutter_Standing_Mic.jpg"
+                      alt="Rachel Hutter speaking with a microphone"
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
+                    />
+                  </div>
                 </div>
 
                 <div style={{ background: TEAL, borderRadius: 16, padding: '1.75rem', color: WHITE }}>
@@ -256,19 +268,6 @@ export default function Speaking() {
                   <p style={{ fontSize: 14, lineHeight: 1.8, opacity: 0.92 }}>
                     &hellip;and practical leadership approach, Rachel combines lessons learned from Disney with real-world experience leading teams through uncertainty, disruption, and rapid change.
                   </p>
-                </div>
-
-                <div style={{ borderRadius: 16, overflow: 'hidden', height: 160 }}>
-                  <img
-                    src="/Hutter SWE Keynote Pano.jpg"
-                    alt="Rachel Hutter keynote audience"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 60%' }}
-                    onError={(e) => {
-                      const target = e.target as HTMLImageElement;
-                      target.parentElement!.style.background = TEAL_DARK;
-                      target.style.display = 'none';
-                    }}
-                  />
                 </div>
               </div>
             </div>
@@ -369,9 +368,9 @@ export default function Speaking() {
 
                 <div style={{ borderRadius: 16, overflow: 'hidden', flex: 1, minHeight: 200 }}>
                   <img
-                    src="/Hutter SWE keynote crowd.jpg"
-                    alt="Rachel Hutter audience"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                    src="/Rachel_Hutter_WE26_Room.jpg"
+                    alt="Rachel Hutter keynote audience at WE26"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
                     onError={(e) => {
                       const target = e.target as HTMLImageElement;
                       target.parentElement!.style.background = TEAL_DARK;
