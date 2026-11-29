@@ -253,7 +253,7 @@ export default function Home() {
             src="/Hutter SWE Keynote crowd.jpg"
             alt="Rachel Hutter speaking"
             fill
-            style={{ objectFit: 'cover', objectPosition: 'center' }}
+            style={{ objectFit: 'cover', objectPosition: 'center 82%' }}
           />
         </div>
       </section>

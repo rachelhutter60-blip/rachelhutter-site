@@ -185,90 +185,97 @@ export default function Speaking() {
 
           {/* ── PANEL 2: KEYNOTE ─────────────────────────────── */}
           {active === 1 && (
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24, alignItems: 'start' }}>
+            <div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.3fr 1fr', gap: 20, alignItems: 'stretch' }}>
 
-              {/* Left: Keynote details */}
-              <div>
-                <div style={{ background: WHITE, borderRadius: 16, padding: '2rem', marginBottom: 20, border: `1px solid ${TEAL}20` }}>
-                  <div style={{ fontSize: 11, letterSpacing: '0.15em', textTransform: 'uppercase', color: TEAL, marginBottom: 6 }}>SIGNATURE KEYNOTE</div>
-                  <div style={{ width: 40, height: 2, background: TEAL, marginBottom: 20 }} />
+                {/* Left: Standing mic photo */}
+                <div style={{ borderRadius: 16, overflow: 'hidden', minHeight: 420, background: TEAL_DARK }}>
+                  <img
+                    src="/Rachel_Hutter_Standing_Mic.jpg"
+                    alt="Rachel Hutter speaking with a microphone"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
+                  />
+                </div>
 
-                  <div style={{ display: 'flex', gap: 14, alignItems: 'flex-start', marginBottom: 20 }}>
-                    <div style={{ width: 48, height: 48, borderRadius: 12, background: TEAL, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 22, flexShrink: 0 }}>
-                      👟
-                    </div>
-                    <div>
-                      <div style={{ fontSize: 13, fontWeight: 700, color: TEAL, letterSpacing: '0.05em', textTransform: 'uppercase', lineHeight: 1.4 }}>
-                        IT&rsquo;S NOT A SPRINT,<br />BUT IT&rsquo;S NOT A MARATHON EITHER
+                {/* Center: Keynote details */}
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+                  <div style={{ background: WHITE, borderRadius: 16, padding: '1.75rem', border: `1px solid ${TEAL}20`, flex: 1 }}>
+                    <div style={{ fontSize: 11, letterSpacing: '0.15em', textTransform: 'uppercase', color: TEAL, marginBottom: 6 }}>SIGNATURE KEYNOTE</div>
+                    <div style={{ width: 40, height: 2, background: TEAL, marginBottom: 18 }} />
+
+                    <div style={{ display: 'flex', gap: 12, alignItems: 'flex-start', marginBottom: 16 }}>
+                      <div style={{ width: 44, height: 44, borderRadius: 12, background: TEAL, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 20, flexShrink: 0 }}>
+                        👟
+                      </div>
+                      <div>
+                        <div style={{ fontSize: 13, fontWeight: 700, color: TEAL, letterSpacing: '0.05em', textTransform: 'uppercase', lineHeight: 1.4 }}>
+                          IT&rsquo;S NOT A SPRINT,<br />BUT IT&rsquo;S NOT A MARATHON EITHER
+                        </div>
                       </div>
                     </div>
+
+                    <p style={{ fontSize: 14, lineHeight: 1.7, color: DARK, marginBottom: 14 }}>
+                      Change initiatives are more critical than ever, yet employees are less willing to drive change.
+                    </p>
+                    <p style={{ fontSize: 14, lineHeight: 1.7, color: DARK, marginBottom: 16 }}>
+                      Rachel will help you learn how to make them successful by sharing:
+                    </p>
+
+                    {[
+                      'How to plan the right course',
+                      'How to train your teams',
+                      'The best fuel for endurance',
+                      'How to prevent burnout',
+                    ].map((item) => (
+                      <div key={item} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', marginBottom: 8 }}>
+                        <div style={{ width: 6, height: 6, borderRadius: '50%', background: TEAL, marginTop: 6, flexShrink: 0 }} />
+                        <span style={{ fontSize: 14, color: DARK }}>{item}</span>
+                      </div>
+                    ))}
                   </div>
 
-                  <p style={{ fontSize: 14, lineHeight: 1.7, color: DARK, marginBottom: 16 }}>
-                    Change initiatives are more critical than ever, yet employees are less willing to drive change.
-                  </p>
-                  <p style={{ fontSize: 14, lineHeight: 1.7, color: DARK, marginBottom: 20 }}>
-                    Rachel will help you learn how to make them successful by sharing:
-                  </p>
-
-                  {[
-                    'How to plan the right course',
-                    'How to train your teams',
-                    'The best fuel for endurance',
-                    'How to prevent burnout',
-                  ].map((item) => (
-                    <div key={item} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', marginBottom: 10 }}>
-                      <div style={{ width: 6, height: 6, borderRadius: '50%', background: TEAL, marginTop: 6, flexShrink: 0 }} />
-                      <span style={{ fontSize: 14, color: DARK }}>{item}</span>
-                    </div>
-                  ))}
+                  <div style={{ background: TEAL, borderRadius: 16, padding: '1.5rem', color: WHITE }}>
+                    <div style={{ fontSize: 11, letterSpacing: '0.15em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 6, textAlign: 'center' }}>WHY AUDIENCES LOVE RACHEL</div>
+                    <div style={{ width: 40, height: 2, background: 'rgba(255,255,255,0.4)', margin: '0 auto 14px' }} />
+                    {[
+                      'Authentic leadership',
+                      'Real-world lessons',
+                      'Actionable tools',
+                      'Disney standard of excellence',
+                    ].map((item) => (
+                      <div key={item} style={{ textAlign: 'center', fontSize: 14, opacity: 0.9, padding: '6px 0', borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
+                        {item}
+                      </div>
+                    ))}
+                  </div>
                 </div>
 
-                {/* Why audiences love Rachel */}
-                <div style={{ background: TEAL, borderRadius: 16, padding: '2rem', color: WHITE }}>
-                  <div style={{ fontSize: 11, letterSpacing: '0.15em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 6, textAlign: 'center' }}>WHY AUDIENCES LOVE RACHEL</div>
-                  <div style={{ width: 40, height: 2, background: 'rgba(255,255,255,0.4)', margin: '0 auto 20px' }} />
-
-                  {[
-                    'Authentic leadership',
-                    'Real-world lessons',
-                    'Actionable tools',
-                    'Disney standard of excellence',
-                  ].map((item) => (
-                    <div key={item} style={{ textAlign: 'center', fontSize: 15, opacity: 0.9, padding: '8px 0', borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
-                      {item}
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Right: Photos + storytelling text */}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-                  <div style={{ borderRadius: 16, overflow: 'hidden', height: 380, background: TEAL_DARK }}>
+                {/* Right: stacked photos */}
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 12, minHeight: 420 }}>
+                  <div style={{ borderRadius: 16, overflow: 'hidden', flex: 1, background: TEAL_DARK }}>
+                    <img
+                      src="/Rachel_Hutter_Smile_Portrait.jpg"
+                      alt="Rachel Hutter smiling"
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' }}
+                    />
+                  </div>
+                  <div style={{ borderRadius: 16, overflow: 'hidden', flex: 1, background: TEAL_DARK }}>
                     <img
                       src="/Rachel_Hutter_Widener_Keynote.jpg"
                       alt="Rachel Hutter speaking at Widener University"
-                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center center' }}
-                    />
-                  </div>
-                  <div style={{ borderRadius: 16, overflow: 'hidden', height: 380, background: TEAL_DARK }}>
-                    <img
-                      src="/Rachel_Hutter_Standing_Mic.jpg"
-                      alt="Rachel Hutter speaking with a microphone"
-                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
+                      style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' }}
                     />
                   </div>
                 </div>
+              </div>
 
-                <div style={{ background: TEAL, borderRadius: 16, padding: '1.75rem', color: WHITE }}>
-                  <p style={{ fontSize: 14, lineHeight: 1.8, marginBottom: 12, fontStyle: 'italic', fontWeight: 600 }}>
-                    Known for her authentic storytelling&hellip;
-                  </p>
-                  <p style={{ fontSize: 14, lineHeight: 1.8, opacity: 0.92 }}>
-                    &hellip;and practical leadership approach, Rachel combines lessons learned from Disney with real-world experience leading teams through uncertainty, disruption, and rapid change.
-                  </p>
-                </div>
+              <div style={{ background: TEAL, borderRadius: 16, padding: '1.75rem', color: WHITE, marginTop: 20 }}>
+                <p style={{ fontSize: 14, lineHeight: 1.8, marginBottom: 12, fontStyle: 'italic', fontWeight: 600 }}>
+                  Known for her authentic storytelling&hellip;
+                </p>
+                <p style={{ fontSize: 14, lineHeight: 1.8, opacity: 0.92 }}>
+                  &hellip;and practical leadership approach, Rachel combines lessons learned from Disney with real-world experience leading teams through uncertainty, disruption, and rapid change.
+                </p>
               </div>
             </div>
           )}
