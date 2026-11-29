@@ -281,9 +281,9 @@ export default function Home() {
                 title: 'Disney Executive',
               },
               {
-                quote: 'The day I gave up small fights is the day I became successful.',
-                name: 'Angel Price',
-                title: 'Disney Executive',
+                quote: 'Several chapters were my favorite until I read the next one. I found myself wishing I could have read this book 20 years ago.',
+                name: 'Early reader',
+                title: 'Running Your Career',
               },
               {
                 quote: '"I can run longer than you can stand." This line stopped me cold. Rachel does not just share leadership lessons. She lives them.',
