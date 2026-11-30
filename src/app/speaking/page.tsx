@@ -45,10 +45,10 @@ export default function Speaking() {
     <main style={{ fontFamily: 'Georgia, serif', background: TEAL_LIGHT, minHeight: '100vh' }}>
 
       {/* Header */}
-      <div style={{ background: TEAL, padding: '1.25rem 2rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <a href="/" style={{ color: WHITE, textDecoration: 'none', fontSize: 14, opacity: 0.8 }}>← Back to Home</a>
-        <div style={{ color: WHITE, fontSize: 13, letterSpacing: '0.1em', textTransform: 'uppercase' }}>Speaking</div>
-        <div style={{ width: 100 }} />
+      <div style={{ background: TEAL, padding: '1rem 1.25rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12 }}>
+        <a href="/" style={{ color: WHITE, textDecoration: 'none', fontSize: 13, opacity: 0.8 }}>← Home</a>
+        <div style={{ color: WHITE, fontSize: 12, letterSpacing: '0.1em', textTransform: 'uppercase' }}>Speaking</div>
+        <div style={{ width: 48 }} />
       </div>
 
       {/* Keynote banner */}
@@ -62,13 +62,13 @@ export default function Speaking() {
             display: 'block',
             objectFit: 'cover',
             objectPosition: 'center right',
-            maxHeight: 280,
+            maxHeight: 180,
           }}
         />
       </div>
 
       {/* Tab navigation */}
-      <div style={{ background: TEAL_DARK, display: 'flex', justifyContent: 'center', gap: 0 }}>
+      <div className="flex overflow-x-auto justify-start md:justify-center [&>button]:shrink-0 [&>button]:px-3.5 [&>button]:py-2.5 [&>button]:text-xs md:[&>button]:px-7 md:[&>button]:py-3 md:[&>button]:text-[13px] [&>button]:whitespace-nowrap" style={{ background: TEAL_DARK, gap: 0 }}>
         {panels.map((p, i) => (
           <button
             key={p.id}
@@ -77,8 +77,6 @@ export default function Speaking() {
               background: i === active ? WHITE : 'transparent',
               color: i === active ? TEAL : 'rgba(255,255,255,0.7)',
               border: 'none',
-              padding: '12px 28px',
-              fontSize: 13,
               fontFamily: 'Georgia, serif',
               fontWeight: i === active ? 600 : 400,
               cursor: 'pointer',
@@ -93,7 +91,7 @@ export default function Speaking() {
       </div>
 
       {/* Panel container */}
-      <div style={{ maxWidth: 960, margin: '0 auto', padding: '2rem 1.5rem' }}>
+      <div style={{ maxWidth: 960, margin: '0 auto', padding: '1.5rem 1rem' }}>
 
         <div style={{
           opacity: animating ? 0 : 1,
@@ -105,17 +103,17 @@ export default function Speaking() {
           {active === 0 && (
             <div>
               {/* Photo + Bio side by side */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24, alignItems: 'stretch', marginBottom: 24 }}>
-                <div style={{ borderRadius: 16, overflow: 'hidden', background: TEAL_DARK, minHeight: 320 }}>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6" style={{ alignItems: 'stretch', marginBottom: 24 }}>
+                <div style={{ borderRadius: 16, overflow: 'hidden', background: TEAL_DARK, minHeight: 240 }}>
                   <img
                     src="/Rachel_Hutter_Radiate_Change.jpg"
                     alt="Rachel Hutter speaking at a podium"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center', display: 'block' }}
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center', display: 'block', minHeight: 240 }}
                   />
                 </div>
 
-                <div style={{ background: TEAL, borderRadius: 16, padding: '2rem', color: WHITE, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                  <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
+                <div style={{ background: TEAL, borderRadius: 16, padding: '1.5rem', color: WHITE, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+                  <div style={{ textAlign: 'center', marginBottom: '1.25rem' }}>
                     <div style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 6 }}>BIO</div>
                     <div style={{ width: 40, height: 2, background: 'rgba(255,255,255,0.5)', margin: '0 auto 16px' }} />
                   </div>
@@ -130,7 +128,7 @@ export default function Speaking() {
               </div>
 
               {/* Tagline + Name + Contact */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 20, alignItems: 'stretch' }}>
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-5" style={{ alignItems: 'stretch' }}>
 
                 {/* Tagline card */}
                 <div style={{ background: WHITE, borderRadius: 16, padding: '2rem', textAlign: 'center', border: `1px solid ${TEAL}20`, display: 'flex', alignItems: 'center' }}>
@@ -186,10 +184,10 @@ export default function Speaking() {
           {/* ── PANEL 2: KEYNOTE ─────────────────────────────── */}
           {active === 1 && (
             <div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.3fr 1fr', gap: 20, alignItems: 'stretch' }}>
+              <div className="grid grid-cols-1 md:grid-cols-[1fr_1.3fr_1fr] gap-5" style={{ alignItems: 'stretch' }}>
 
                 {/* Left: Standing mic photo */}
-                <div style={{ borderRadius: 16, overflow: 'hidden', minHeight: 420, background: TEAL_DARK }}>
+                <div className="min-h-[280px] max-h-[360px] md:min-h-[420px] md:max-h-none" style={{ borderRadius: 16, overflow: 'hidden', background: TEAL_DARK }}>
                   <img
                     src="/Rachel_Hutter_Standing_Mic.jpg"
                     alt="Rachel Hutter speaking with a microphone"
@@ -251,7 +249,7 @@ export default function Speaking() {
                 </div>
 
                 {/* Right: stacked photos */}
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 12, minHeight: 420 }}>
+                <div className="flex flex-row md:flex-col gap-3 min-h-0 md:min-h-[420px] [&>div]:min-h-[180px] md:[&>div]:min-h-0" style={{ display: 'flex', gap: 12 }}>
                   <div style={{ borderRadius: 16, overflow: 'hidden', flex: 1, background: TEAL_DARK }}>
                     <img
                       src="/Rachel_Hutter_Smile_Portrait.jpg"
@@ -282,7 +280,7 @@ export default function Speaking() {
 
           {/* ── PANEL 3: TAKEAWAYS ───────────────────────────── */}
           {active === 2 && (
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
 
               {/* Left: Takeaways */}
               <div style={{ background: WHITE, borderRadius: 16, padding: '2rem', border: `1px solid ${TEAL}20` }}>
@@ -448,9 +446,9 @@ export default function Speaking() {
       </div>
 
       {/* Footer strip */}
-      <div style={{ background: TEAL_DARK, padding: '1rem 2rem', marginTop: '2rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+      <div style={{ background: TEAL_DARK, padding: '1rem 1.25rem', marginTop: '2rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
         <span style={{ color: 'rgba(255,255,255,0.6)', fontSize: 12 }}>rachelhutter.com</span>
-        <div style={{ display: 'flex', gap: 24 }}>
+        <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
           <a href="/trail-markers" style={{ color: 'rgba(255,255,255,0.7)', fontSize: 12, textDecoration: 'none' }}>Find Your Trail Markers</a>
           <a href="/survey" style={{ color: 'rgba(255,255,255,0.7)', fontSize: 12, textDecoration: 'none' }}>Leadership Survey</a>
         </div>

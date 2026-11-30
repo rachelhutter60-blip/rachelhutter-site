@@ -153,7 +153,7 @@ export default function Survey() {
   }
 
   return (
-    <main style={{ maxWidth: 640, margin: '0 auto', padding: '3rem 1.5rem', fontFamily: 'Georgia, serif', color: '#222' }}>
+    <main style={{ maxWidth: 640, margin: '0 auto', padding: '2rem 1rem', fontFamily: 'Georgia, serif', color: '#222' }}>
 
       {/* Header */}
       <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
@@ -188,7 +188,7 @@ export default function Survey() {
           <p style={{ fontSize: 14, fontWeight: 600, color: '#111', marginBottom: 14, lineHeight: 1.5 }}>{q.title}</p>
 
           {/* Extremes */}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, marginBottom: 12 }}>
+          <div className="grid grid-cols-1 sm:grid-cols-2" style={{ display: 'grid', gap: 8, marginBottom: 12 }}>
             {[q.a, q.b].map((side, i) => (
               <div key={i} style={{ background: '#f9fafb', border: '1px solid #e5e7eb', borderRadius: 8, padding: '10px 12px' }}>
                 <div style={{ fontSize: 10, fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.05em', color: i === 0 ? '#1d4ed8' : '#6b7280', marginBottom: 4 }}>
@@ -201,7 +201,7 @@ export default function Survey() {
           </div>
 
           {/* Spectrum buttons */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 6 }}>
+          <div className="grid grid-cols-2 md:grid-cols-4" style={{ display: 'grid', gap: 6 }}>
             {SPECTRUM.map((opt) => {
               const selected = answers[q.id] === opt.key;
               return (
@@ -272,7 +272,7 @@ export default function Survey() {
         <p style={{ fontSize: 14, fontWeight: 600, color: '#111', marginBottom: 14, lineHeight: 1.5 }}>
           How many years of full-time work experience do you have?
         </p>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
+        <div className="grid grid-cols-1 sm:grid-cols-2" style={{ display: 'grid', gap: 8 }}>
           {EXPERIENCE.map((opt) => {
             const sel = experience === opt;
             return (

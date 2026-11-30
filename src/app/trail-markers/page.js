@@ -186,7 +186,7 @@ export default function TrailMarkers() {
   };
 
   return (
-    <main style={{ maxWidth: 720, margin: '0 auto', padding: '3rem 1.5rem', fontFamily: 'Georgia, serif', color: '#222' }}>
+    <main style={{ maxWidth: 720, margin: '0 auto', padding: '2rem 1rem', fontFamily: 'Georgia, serif', color: '#222' }}>
 
       {/* Header */}
       <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>

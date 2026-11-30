@@ -13,16 +13,11 @@ export default function Home() {
     <div className="min-h-screen bg-white" style={{ fontFamily: 'var(--font-inter, sans-serif)' }}>
 
       {/* ── NAV ─────────────────────────────────────────────── */}
-      <nav style={{
-        position: 'sticky', top: 0, zIndex: 50,
-        background: 'white', borderBottom: '1px solid #e5e7eb',
-        padding: '0 2rem', height: 64,
-        display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-      }}>
+      <nav className="sticky top-0 z-50 bg-white border-b border-gray-200 px-4 py-3 md:px-8 md:py-0 md:h-16 flex flex-wrap md:flex-nowrap items-center justify-between gap-2">
         <span style={{ fontFamily: 'var(--font-playfair, serif)', fontSize: 20, fontWeight: 700, color: '#1a7268' }}>
           Rachel Hutter
         </span>
-        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', justifyContent: 'flex-end' }}>
+        <div className="flex flex-wrap gap-1.5 md:gap-2 justify-start md:justify-end w-full md:w-auto [&>a]:text-[13px] md:[&>a]:text-sm [&>a]:px-2.5 [&>a]:py-1.5 md:[&>a]:px-3.5 md:[&>a]:py-1.5">
           {[
             { label: 'Speaking', href: '/speaking' },
             { label: 'Trail Markers', href: '/trail-markers' },
@@ -32,8 +27,8 @@ export default function Home() {
               key={link.href}
               href={link.href}
               style={{
-                fontSize: 14, color: '#374151', textDecoration: 'none',
-                padding: '6px 14px', borderRadius: 6,
+                color: '#374151', textDecoration: 'none',
+                borderRadius: 6,
               }}
             >
               {link.label}
@@ -42,8 +37,8 @@ export default function Home() {
           <Link
             href="/speaking"
             style={{
-              fontSize: 14, fontWeight: 600, color: 'white',
-              padding: '6px 18px', borderRadius: 6,
+              fontWeight: 600, color: 'white',
+              borderRadius: 6,
               backgroundColor: '#1a7268', textDecoration: 'none',
             }}
           >
@@ -53,7 +48,7 @@ export default function Home() {
       </nav>
 
       {/* ── BOOK COMING SOON ────────────────────────────────── */}
-      <section style={{ background: '#f8faf9', padding: '2rem 2rem 0', borderBottom: '1px solid #e5e7eb' }}>
+      <section className="px-4 pt-6 md:px-8 md:pt-8" style={{ background: '#f8faf9', borderBottom: '1px solid #e5e7eb' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', textAlign: 'center' }}>
           <Image
             src="/RachelHutter_FBLI_Post_ComingSoon.png"
@@ -73,20 +68,20 @@ export default function Home() {
       </section>
 
       {/* ── HERO ────────────────────────────────────────────── */}
-      <section style={{ background: '#1a7268', color: 'white', padding: '5rem 2rem' }}>
-        <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3rem', alignItems: 'center' }}>
+      <section className="px-4 py-12 md:px-8 md:py-20" style={{ background: '#1a7268', color: 'white' }}>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-12" style={{ maxWidth: 900, margin: '0 auto', alignItems: 'center' }}>
           <div>
             <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 16 }}>
               Keynote Speaker · Leadership Author
             </p>
             <h1 style={{
               fontFamily: 'var(--font-playfair, serif)',
-              fontSize: 'clamp(2rem, 4vw, 3rem)',
+              fontSize: 'clamp(1.75rem, 6vw, 3rem)',
               fontWeight: 700, lineHeight: 1.2, marginBottom: 20,
             }}>
               Navigate change without losing what matters most.
             </h1>
-            <p style={{ fontSize: 17, lineHeight: 1.8, opacity: 0.9, marginBottom: 32 }}>
+            <p style={{ fontSize: 16, lineHeight: 1.8, opacity: 0.9, marginBottom: 32 }}>
               The Disney executive who teaches leaders how to navigate change without sacrificing trust, culture, or performance.
             </p>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
@@ -94,7 +89,7 @@ export default function Home() {
                 href="/speaking"
                 style={{
                   display: 'inline-block', backgroundColor: 'white', color: '#1a7268',
-                  fontWeight: 700, fontSize: 15, padding: '12px 28px',
+                  fontWeight: 700, fontSize: 15, padding: '12px 22px',
                   borderRadius: 8, textDecoration: 'none',
                 }}
               >
@@ -105,7 +100,7 @@ export default function Home() {
                 style={{
                   display: 'inline-block',
                   border: '2px solid rgba(255,255,255,0.6)', color: 'white',
-                  fontWeight: 600, fontSize: 15, padding: '12px 28px',
+                  fontWeight: 600, fontSize: 15, padding: '12px 22px',
                   borderRadius: 8, textDecoration: 'none',
                 }}
               >
@@ -114,8 +109,8 @@ export default function Home() {
             </div>
           </div>
           <div style={{ display: 'flex', justifyContent: 'center' }}>
-            <div style={{
-              width: 300, height: 360, borderRadius: 16, overflow: 'hidden',
+            <div className="w-[min(240px,70vw)] md:w-[300px] aspect-[5/6] mx-auto" style={{
+              borderRadius: 16, overflow: 'hidden',
               border: '4px solid rgba(255,255,255,0.25)',
             }}>
               <Image
@@ -132,10 +127,10 @@ export default function Home() {
       </section>
 
       {/* ── CREDENTIALS STRIP ───────────────────────────────── */}
-      <section style={{ background: '#f8faf9', borderBottom: '1px solid #e5e7eb', padding: '1.5rem 2rem' }}>
+      <section style={{ background: '#f8faf9', borderBottom: '1px solid #e5e7eb', padding: '1.25rem 1rem' }}>
         <div style={{
           maxWidth: 900, margin: '0 auto',
-          display: 'flex', gap: '2rem', flexWrap: 'wrap',
+          display: 'flex', gap: '1.25rem', flexWrap: 'wrap',
           justifyContent: 'center', alignItems: 'center',
         }}>
           {[
@@ -145,8 +140,8 @@ export default function Home() {
             { label: '50 Women to Watch', sub: '50/50 Women on Boards 2026' },
             { label: '38 states', sub: 'and counting' },
           ].map((c) => (
-            <div key={c.label} style={{ textAlign: 'center', padding: '0 1rem' }}>
-              <div style={{ fontSize: 17, fontWeight: 700, color: '#1a7268' }}>{c.label}</div>
+            <div key={c.label} style={{ textAlign: 'center', padding: '0 0.5rem', minWidth: 120 }}>
+              <div style={{ fontSize: 16, fontWeight: 700, color: '#1a7268' }}>{c.label}</div>
               <div style={{ fontSize: 12, color: '#6b7280', marginTop: 2 }}>{c.sub}</div>
             </div>
           ))}
@@ -154,8 +149,8 @@ export default function Home() {
       </section>
 
       {/* ── ABOUT ───────────────────────────────────────────── */}
-      <section style={{ padding: '5rem 2rem' }}>
-        <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
+      <section className="px-4 py-12 md:px-8 md:py-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-12" style={{ maxWidth: 900, margin: '0 auto', alignItems: 'center' }}>
           <div style={{ borderRadius: 16, overflow: 'hidden' }}>
             <Image
               src="/Hutter SWE Keynote Landscape.jpg"
@@ -197,15 +192,15 @@ export default function Home() {
       </section>
 
       {/* ── KEYNOTE ─────────────────────────────────────────── */}
-      <section style={{ background: '#f8faf9', padding: '5rem 2rem' }}>
+      <section className="px-4 py-12 md:px-8 md:py-20" style={{ background: '#f8faf9' }}>
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+          <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
             <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#1a7268', marginBottom: 12 }}>
               Signature Keynote
             </p>
             <h2 style={{
               fontFamily: 'var(--font-playfair, serif)',
-              fontSize: 'clamp(1.6rem, 3vw, 2.2rem)',
+              fontSize: 'clamp(1.5rem, 5vw, 2.2rem)',
               fontWeight: 700, color: '#111', lineHeight: 1.3, marginBottom: 16,
             }}>
               It&apos;s Not a Sprint, But It&apos;s Not a Marathon Either
@@ -214,7 +209,7 @@ export default function Home() {
               Change initiatives are more critical than ever, yet employees are less willing to drive them. Rachel teaches leaders how to make change initiatives successful — and sustainable.
             </p>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 20, marginBottom: '2.5rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: 16, marginBottom: '2.5rem' }}>
             {[
               { icon: '🗺️', title: 'Plan the right course', body: 'Design change initiatives that teams can actually follow.' },
               { icon: '🏃', title: 'Train your teams', body: 'Build the muscle for change before the race begins.' },
@@ -248,7 +243,7 @@ export default function Home() {
 
       {/* ── PHOTOS ──────────────────────────────────────────── */}
       <section>
-        <div style={{ position: 'relative', height: 360, overflow: 'hidden' }}>
+        <div className="h-[220px] sm:h-[280px] md:h-[360px]" style={{ position: 'relative', overflow: 'hidden' }}>
           <Image
             src="/Hutter SWE Keynote crowd.jpg"
             alt="Rachel Hutter speaking"
@@ -259,21 +254,21 @@ export default function Home() {
       </section>
 
       {/* ── TESTIMONIALS ────────────────────────────────────── */}
-      <section style={{ background: '#1a7268', padding: '5rem 2rem', color: 'white' }}>
+      <section className="px-4 py-12 md:px-8 md:py-20" style={{ background: '#1a7268', color: 'white' }}>
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+          <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
             <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', opacity: 0.7, marginBottom: 12 }}>
               What leaders say
             </p>
             <h2 style={{
               fontFamily: 'var(--font-playfair, serif)',
-              fontSize: 'clamp(1.6rem, 3vw, 2rem)',
+              fontSize: 'clamp(1.5rem, 5vw, 2rem)',
               fontWeight: 700, lineHeight: 1.3,
             }}>
               The trail markers that changed how I lead.
             </h2>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 24 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 20 }}>
             {[
               {
                 quote: 'Rachel taught me courage over comfort. There is no courage without vulnerability, and I appreciate how she authentically shares her hurdles in life and in her career with the intent for me to learn and grow.',
@@ -319,8 +314,8 @@ export default function Home() {
       </section>
 
       {/* ── TRAIL MARKERS ───────────────────────────────────── */}
-      <section style={{ padding: '5rem 2rem' }}>
-        <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
+      <section className="px-4 py-12 md:px-8 md:py-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-12" style={{ maxWidth: 900, margin: '0 auto', alignItems: 'center' }}>
           <div>
             <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#1a7268', marginBottom: 12 }}>
               From the book
@@ -397,14 +392,14 @@ export default function Home() {
       </section>
 
       {/* ── BOOK CTA ────────────────────────────────────────── */}
-      <section style={{ background: '#f8faf9', padding: '5rem 2rem', textAlign: 'center', borderTop: '1px solid #e5e7eb' }}>
+      <section className="px-4 py-12 md:px-8 md:py-20" style={{ background: '#f8faf9', textAlign: 'center', borderTop: '1px solid #e5e7eb' }}>
         <div style={{ maxWidth: 640, margin: '0 auto' }}>
           <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#1a7268', marginBottom: 12 }}>
             Coming soon
           </p>
           <h2 style={{
             fontFamily: 'var(--font-playfair, serif)',
-            fontSize: 'clamp(1.6rem, 3vw, 2.2rem)',
+            fontSize: 'clamp(1.5rem, 5vw, 2.2rem)',
             fontWeight: 700, color: '#111', lineHeight: 1.3, marginBottom: 16,
           }}>
             Running Your Career:<br />Trail Markers to Your Dream
@@ -426,8 +421,8 @@ export default function Home() {
       </section>
 
       {/* ── FOOTER ──────────────────────────────────────────── */}
-      <footer style={{ background: '#145a51', color: 'white', padding: '3rem 2rem' }}>
-        <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '2rem' }}>
+      <footer style={{ background: '#145a51', color: 'white', padding: '2.5rem 1.25rem' }}>
+        <div style={{ maxWidth: 900, margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '1.75rem' }}>
           <div>
             <div style={{ fontFamily: 'var(--font-playfair, serif)', fontSize: 20, fontWeight: 700, marginBottom: 12 }}>
               Rachel Hutter
