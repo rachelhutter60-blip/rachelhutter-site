@@ -161,8 +161,8 @@ export default function Speaking() {
                     <span style={{ fontSize: 14, fontWeight: 600 }}>321-354-5866</span>
                   </a>
 
-                  <a href="mailto:rachelhutter60@gmail.com" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, color: WHITE, textDecoration: 'none', marginBottom: 16 }}>
-                    <span style={{ fontSize: 13 }}>rachelhutter60@gmail.com</span>
+                  <a href="mailto:DoingHardThings2026@gmail.com" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, color: WHITE, textDecoration: 'none', marginBottom: 16 }}>
+                    <span style={{ fontSize: 13 }}>DoingHardThings2026@gmail.com</span>
                   </a>
 
                   <div style={{ borderTop: '1px solid rgba(255,255,255,0.2)', paddingTop: 12 }}>
@@ -335,7 +335,7 @@ export default function Speaking() {
                     Ready to bring Disney-caliber leadership insights to your next event? Rachel is available for keynotes, workshops, and executive sessions.
                   </p>
                   <a
-                    href="mailto:rachelhutter60@gmail.com?subject=Speaking Inquiry"
+                    href="mailto:DoingHardThings2026@gmail.com?subject=Speaking Inquiry"
                     style={{
                       display: 'inline-block',
                       background: WHITE,

@@ -459,8 +459,8 @@ export default function Home() {
             <div style={{ fontSize: 12, fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.1em', opacity: 0.6, marginBottom: 16 }}>
               Contact
             </div>
-            <a href="mailto:rachelhutter60@gmail.com" style={{ color: 'rgba(255,255,255,0.8)', fontSize: 14, textDecoration: 'none', display: 'block', marginBottom: 8 }}>
-              rachelhutter60@gmail.com
+            <a href="mailto:DoingHardThings2026@gmail.com" style={{ color: 'rgba(255,255,255,0.8)', fontSize: 14, textDecoration: 'none', display: 'block', marginBottom: 8 }}>
+              DoingHardThings2026@gmail.com
             </a>
             <a href="tel:3213545866" style={{ color: 'rgba(255,255,255,0.8)', fontSize: 14, textDecoration: 'none', display: 'block', marginBottom: 16 }}>
               321-354-5866
