@@ -184,14 +184,14 @@ export default function Speaking() {
           {/* ── PANEL 2: KEYNOTE ─────────────────────────────── */}
           {active === 1 && (
             <div>
-              <div className="grid grid-cols-1 md:grid-cols-[1fr_1.3fr_1fr] gap-5" style={{ alignItems: 'stretch' }}>
+              <div className="grid grid-cols-1 md:grid-cols-[1fr_1.3fr_1fr] gap-5" style={{ alignItems: 'start' }}>
 
-                {/* Left: Standing mic photo */}
-                <div className="min-h-[280px] max-h-[360px] md:min-h-[420px] md:max-h-none" style={{ borderRadius: 16, overflow: 'hidden', background: TEAL_DARK }}>
+                {/* Left: Standing mic photo — full body */}
+                <div style={{ borderRadius: 16, overflow: 'hidden', background: TEAL_DARK }}>
                   <img
                     src="/Rachel_Hutter_Standing_Mic.jpg"
                     alt="Rachel Hutter speaking with a microphone"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
+                    style={{ width: '100%', height: 'auto', display: 'block' }}
                   />
                 </div>
 
