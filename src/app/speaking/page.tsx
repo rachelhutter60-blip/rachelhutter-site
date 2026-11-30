@@ -357,9 +357,18 @@ export default function Speaking() {
                 <div style={{ background: WHITE, borderRadius: 16, padding: '1.75rem', border: `1px solid ${TEAL}20` }}>
                   <div style={{ fontSize: 11, letterSpacing: '0.12em', textTransform: 'uppercase', color: TEAL, marginBottom: 12 }}>ALSO BY RACHEL</div>
                   <div style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-                    <div style={{ width: 48, height: 64, background: TEAL, borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 24, flexShrink: 0 }}>
-                      📖
-                    </div>
+                    <img
+                      src="/RachelHutter_Book_Cover_3D.png"
+                      alt="Running Your Career book cover"
+                      style={{
+                        width: 72,
+                        height: 'auto',
+                        borderRadius: 4,
+                        flexShrink: 0,
+                        display: 'block',
+                        boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
+                      }}
+                    />
                     <div>
                       <div style={{ fontSize: 14, fontWeight: 600, color: DARK, marginBottom: 4 }}>
                         Running Your Career: Trail Markers to Your Dream
