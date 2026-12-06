@@ -281,9 +281,9 @@ export default function Home() {
                 title: 'Disney Executive',
               },
               {
-                quote: '"I can run longer than you can stand." This line stopped me cold. Rachel does not just share leadership lessons. She lives them.',
-                name: 'Early reader',
-                title: 'Running Your Career',
+                quote: 'You have an incredible gift for storytelling. Your voice is authentic, your humor feels effortless, and your stories come alive on the page. I think readers, especially leaders (new or experienced) will find the book both inspiring and enlightening. Rather than presenting a list of leadership principles, you invite people to experience them alongside you, and I think that\'s what will make the lessons stick.',
+                name: 'Michele Adams',
+                title: 'VP, Corporate Functions Finance & EDLC, Walmart',
               },
             ].map((t, i) => (
               <div key={i} style={{
