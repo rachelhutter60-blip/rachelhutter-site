@@ -62,9 +62,25 @@ export default function Home() {
               height: 'auto',
               borderRadius: 12,
               boxShadow: '0 12px 40px rgba(0,0,0,0.12)',
-              marginBottom: 24,
+              marginBottom: 28,
             }}
           />
+          <div style={{ maxWidth: 520, margin: '0 auto 32px', textAlign: 'left' }}>
+            <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#1a7268', marginBottom: 8, textAlign: 'center' }}>
+              Email list
+            </p>
+            <h3 style={{
+              fontFamily: 'var(--font-playfair, serif)',
+              fontSize: 'clamp(1.3rem, 4vw, 1.7rem)',
+              fontWeight: 700, color: '#111', lineHeight: 1.3, marginBottom: 10, textAlign: 'center',
+            }}>
+              Join the list and listen to a chapter
+            </h3>
+            <p style={{ fontSize: 15, lineHeight: 1.8, color: '#374151', marginBottom: 18, textAlign: 'center' }}>
+              Sign up for Rachel&apos;s email list and get a link to a chapter audio from the book.
+            </p>
+            <EmailSignup />
+          </div>
         </div>
       </section>
 
@@ -418,22 +434,6 @@ export default function Home() {
           >
             Get your personalized reading plan →
           </Link>
-          <div style={{ marginTop: 36, textAlign: 'left' }}>
-            <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#1a7268', marginBottom: 8, textAlign: 'center' }}>
-              Email list
-            </p>
-            <h3 style={{
-              fontFamily: 'var(--font-playfair, serif)',
-              fontSize: 'clamp(1.3rem, 4vw, 1.7rem)',
-              fontWeight: 700, color: '#111', lineHeight: 1.3, marginBottom: 10, textAlign: 'center',
-            }}>
-              Join the list and listen to a chapter
-            </h3>
-            <p style={{ fontSize: 15, lineHeight: 1.8, color: '#374151', marginBottom: 18, textAlign: 'center' }}>
-              Sign up for Rachel&apos;s email list and get a link to a chapter audio from the book.
-            </p>
-            <EmailSignup />
-          </div>
         </div>
       </section>
 

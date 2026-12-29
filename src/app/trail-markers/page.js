@@ -188,6 +188,12 @@ export default function TrailMarkers() {
   return (
     <main style={{ maxWidth: 720, margin: '0 auto', padding: '2rem 1rem', fontFamily: 'Georgia, serif', color: '#222' }}>
 
+      <div style={{ marginBottom: '1.5rem' }}>
+        <a href="/" style={{ color: '#1a7268', textDecoration: 'none', fontSize: 14, fontWeight: 600 }}>
+          ← Home
+        </a>
+      </div>
+
       {/* Header */}
       <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
         <p style={{ fontSize: 13, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#888', marginBottom: 8 }}>
