@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import EmailSignup from './components/EmailSignup';
 
 export const metadata: Metadata = {
   title: 'Rachel Hutter, PE, CSP — Keynote Speaker & Leadership Author',
@@ -417,6 +418,22 @@ export default function Home() {
           >
             Get your personalized reading plan →
           </Link>
+          <div style={{ marginTop: 36, textAlign: 'left' }}>
+            <p style={{ fontSize: 13, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#1a7268', marginBottom: 8, textAlign: 'center' }}>
+              Email list
+            </p>
+            <h3 style={{
+              fontFamily: 'var(--font-playfair, serif)',
+              fontSize: 'clamp(1.3rem, 4vw, 1.7rem)',
+              fontWeight: 700, color: '#111', lineHeight: 1.3, marginBottom: 10, textAlign: 'center',
+            }}>
+              Join the list and listen to a chapter
+            </h3>
+            <p style={{ fontSize: 15, lineHeight: 1.8, color: '#374151', marginBottom: 18, textAlign: 'center' }}>
+              Sign up for Rachel&apos;s email list and get a link to a chapter audio from the book.
+            </p>
+            <EmailSignup />
+          </div>
         </div>
       </section>
 
