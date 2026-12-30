@@ -131,7 +131,7 @@ export default function Home() {
               border: '4px solid rgba(255,255,255,0.25)',
             }}>
               <Image
-                src="/Rachel Hutter Headshot-2.jpeg"
+                src="/Rachel_Hutter_Headshot.jpg"
                 alt="Rachel Hutter keynote speaker"
                 width={300}
                 height={360}
